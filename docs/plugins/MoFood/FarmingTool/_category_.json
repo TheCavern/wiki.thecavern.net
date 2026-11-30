@@ -1,5 +1,6 @@
 {
   "label": "Farming Tool",
+  "position": 13,
   "link": {
     "type": "doc",
     "id": "plugins/MoFood/FarmingTool/index"

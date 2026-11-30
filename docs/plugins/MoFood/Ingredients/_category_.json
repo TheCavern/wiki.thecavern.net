@@ -1,5 +1,6 @@
 {
   "label": "Ingredients",
+  "position": 9,
   "link": {
     "type": "doc",
     "id": "plugins/MoFood/Ingredients/index"

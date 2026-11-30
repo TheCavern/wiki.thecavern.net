@@ -1,0 +1,9 @@
+{
+  "label": "Seasons & Events",
+  "position": 17,
+  "link": {
+    "type": "generated-index",
+    "slug": "/plugins/mofood/seasons_and_events",
+    "description": "MoFood's seasons, calendar and events."
+  }
+}

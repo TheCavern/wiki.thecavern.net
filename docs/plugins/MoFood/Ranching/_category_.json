@@ -1,5 +1,6 @@
 {
   "label": "Ranching",
+  "position": 12,
   "link": {
     "type": "doc",
     "id": "plugins/MoFood/Ranching/index"
