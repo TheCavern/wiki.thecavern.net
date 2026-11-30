@@ -1,110 +1,105 @@
 ---
 title: Quests
 slug: /plugins/mofood/quests
+sidebar_position: 14
+description: Daily quests, difficulties, Quest Points, Quest Rush and community quests.
 ---
 
-# Quest
-Quests are time-limited tasks designed to add short, repeatable goals and variety to gameplay. Quests reset every 6 hours. When quest reset happens player will be reintroduced to 5 new diffrent quests. 
+import Item from '@site/src/components/MoFood/Item';
+import QuestShop from './_generated/shop_quest.mdx';
 
-:::info
-Quest can be unlocked after reaching Cooking Mastery Lvl 20
+# Quests
+
+Quests are short tasks like "harvest 80 crops" or "cook 40 dishes". They're one of the best ways to earn **Quest Points**, which you need for your Farming Tool and the Quest Shop.
+
+:::info[Unlocking quests]
+Quests unlock at **Cooking level 20**. Open them from `/food` → **Quests**.
 :::
 
+## How quests work
 
-## Objectives
-Each quest belongs to one of four objective types. A quest may include between 1-3 objectives, but every objective in the same quest will be of the same type (a single quest cannot mix objective types). For each objective the required amount is chosen randomly between the objective's defined minimum and maximum values, and that randomized value is then multiplied by the quest's difficulty multiplier to produce the final requirement.
+- You get **5 quests** to pick from, and the selection **refreshes every 6 hours**.
+- Each quest has 1 to 3 objectives, all of the same type.
+- The amount you need is random, then multiplied by the quest's difficulty.
+- Once you accept a quest, you keep it even after the selection refreshes. (Expert quests still have to be finished before their time runs out.)
 
+### Objective types
 
-### Crop
-This objective requires the player to farm planted crops. The exact required amount is randomized between the Min and Max values and scaled by difficulty.
-
-|Min|Max|      
-|-|-|
-|50|125|
-
-
-### Consumable
-This objective requires the player to craft or cook consumable food items in the Kitchen. The required amount is randomized between the Min and Max values and scaled by difficulty.
-
-|Min|Max|      
-|-|-|
-|25|75|
-
-
-### Tree
-This objective requires players to harvest bonsai. The required count is randomized between the Min and Max values and scaled by difficulty.
-
-|Min|Max|      
-|-|-|
-|3|10|
-
-
-### Brewing
-This objective requires the player to brew beverages. In addition to a randomized quantity (between Min and Max, scaled by difficulty), brewing objectives also impose a required minimum brew quality, it will only accepts brewed items whose quality falls within the minimum quality.
-
-|Min|Max|Min Quality|Max Quality|
-|-|-|-|-|
-|1|3|3|15|
-
+| Type | What you do | Base amount |
+|-|-|-|
+| 🌱 **Crop** | Harvest crops | 50–125 |
+| 🍳 **Consumable** | Cook dishes | 25–75 |
+| 🌳 **Tree** | Harvest bonsai | 3–10 |
+| 🍺 **Brewing** | Brew drinks with at least a certain quality (ageing stage 3–15) | 1–3 |
 
 ## Difficulties
-Quests have selectable difficulties. Difficulty affects the amount required for objectives (via the requirement multiplier), the reward amounts (via the reward multiplier), and for some higher difficulties, it also imposes a time limit within which the quest have to be completed.
 
-**Base Reweards**
-|Base Reweards|Amount|
+Harder quests ask for more but pay a lot more. You unlock difficulties as your Cooking level goes up.
+
+| Difficulty | Unlocks at | Amount needed | Rewards | Time limit |
+|-|-|-|-|-|
+| Easy | Cooking 20 | ×1 | ×1 | None |
+| Medium | Cooking 30 | ×1.5 | ×1.3 | None |
+| Hard | Cooking 40 | ×2 | ×1.8 | None |
+| Expert | Cooking 50 | ×3 | ×2.5 | 12 hours |
+
+### Rewards
+
+Before the difficulty multiplier, a quest gives:
+
+| Reward | Base amount |
 |-|-|
-|Money|1000|
-|Exp|200|
-|Mastery Exp|50|
-|Quest Point|1|
+| 💵 Money | $1,000 |
+| ✨ XP | 200 |
+| 📈 Mastery XP | 50 |
+| 🏅 Quest Points | 1 |
 
-:::info
-When Quest Point is multiplied, and the end value is not a round number, it will round up to the nearest round number.
+Quest Points are always rounded **up**, so even a Medium quest gives 2.
+
+:::tip[Stuck with bad quests?]
+A <Item id="QUEST_REROLL" /> gives you a fresh set of quests. You can buy them from the [Traveling Merchant](/plugins/mofood/town#traveling-merchant) or get them from deliveries. A **Quester** bonsai tome can even finish a quest for you instantly.
 :::
-
-|Difficulty|Requirement Multiplier|Reward Multiplier|Time Limit|
-|-|-|-|-|
-|Easy|1.0|1.0|-|
-|Medium|1.5|1.5|-|
-|Hard|2.5|3.0|24h|
-|Expert|3.0|4.0|12h|
-
-:::info
-Once you accept a quest you will hold onto that quest even after timer resets. But if there is a time limit, then you have to finish it before the deadline.
-:::
-
 
 ## Quest Points
-Quest Points are a secondary currency earned from completing quests. Quest Points are spent in the Quest Shop to purchase unique items. One other use of quest point is that certain farming-tool enchantments or upgrades require Quest Points as part of their purchase cost.
 
+Quest Points are MoFood's second currency. You earn them from quests, Quest Rush streaks and community quests, and spend them on:
+
+- Unlocking [farming tool enchantments](/plugins/mofood/farming_tool/enchantments) and their prestiges
+- [Tool tier upgrades](/plugins/mofood/farming_tool/upgrades)
+- Items in the **Quest Shop**
 
 ### Quest Shop
 
-|Wares|Cost(Quest Point)|Level Requirement|Limit|
-|-|-|-|-|
-|Blueprint|100|Lvl 25 Gardening|-|
-|Seed Remover|20|Lvl 25 Gardening|-|
-|Auto Milking Bucket|100|Lvl 25 Cooking|1|
-|Hoe Augmenter|100|Lvl 25 Gardening|-| -->
-
-## Quest Milestone
-Quest Milestones are cumulative progress thresholds for quest completions. Reaching specified milestones grants milestone rewards.
-
-:::warning
-Feature aint done
-:::
-
+<QuestShop />
 
 ## Quest Rush
-Quest Rush is an optional gameplay mechanic that temporarily increases the rewards for completing quests. Activating Quest Rush costs 200,000 Noms and applies the rush reward bonus to eligible quests for a limited duration. Each objective type has its own Rush time window (the duration during which completing that type benefits from the rush). Use Quest Rush when you want to maximize return on time invested in a particular objective type.
 
-|Objective Type|Time|
+**Quest Rush** is a challenge mode for when you want to grind. It costs **200,000 Noms** to enter. You get a quest of the type you choose and have to finish it within a time limit. Every quest you finish adds one to your **streak** and makes the next one about 10% bigger (up to 3× the starting amount). Miss the timer and the rush ends.
+
+| Type | Time per quest |
 |-|-|
-|Crop|1 hour|
-|Consumable|1 hour|
-|Tree|2 hour|
-|Brewing|1.5 hour|
+| Crop | 1 hour |
+| Consumable | 1 hour |
+| Tree | 2 hours |
+| Brewing | 1.5 hours |
 
-:::warning
-Feature aint done
-:::
+Rushes start at Medium difficulty. Hitting streak checkpoints gives bonus rewards:
+
+| Streak | Bonus |
+|-|-|
+| 5 | 10 Quest Points + <Item id="SMALL_NOM_POUCH" /> |
+| 10 | 15 Quest Points |
+| 15 | 15 Quest Points + <Item id="MEDIUM_NOM_POUCH" /> |
+| 20 | 20 Quest Points |
+| 25 | 50 Quest Points (max streak) |
+
+## Community Quests
+
+Sometimes (about 1 in 10 refreshes) a **community quest** shows up. It's one huge goal the whole server works on together, like:
+
+- Cooking 5,000–25,000 dishes
+- Earning 500,000–2,500,000 mastery XP
+- Growing bonsai for 20–100 hours in total
+- Harvesting 10,000–100,000 crops
+
+When the server finishes it, everyone who helped with at least **5%** of the goal gets a reward: money, mastery XP and **25 Quest Points**. The player who rerolled it into existence gets a double share and **50 Quest Points**.

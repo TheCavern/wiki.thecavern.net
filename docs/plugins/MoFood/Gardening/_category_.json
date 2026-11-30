@@ -1,5 +1,6 @@
 {
   "label": "Gardening",
+  "position": 5,
   "link": {
     "type": "doc",
     "id": "plugins/MoFood/Gardening/index"

@@ -1,46 +1,63 @@
 ---
-title: MoFood
+title: Ingredients
 slug: /plugins/mofood/ingredients
+description: All MoFood ingredients, where they come from and how to store them.
 ---
 
+import Item from '@site/src/components/MoFood/Item';
+import Gallery from '@site/src/components/MoFood/Gallery';
 
-# MoFood
-Augment is another addition to pyrofishing that makes fishing a lot more fun. Augment is like an enchant for your rod. But unlike regular enchants, you dont use anvils and enchantment table to create or transfer them.
+# Ingredients
 
-There is a lot of augments out there and each of them can do diffrent things. Just like enchants, each of them can have multiple levels and there are max levels for each of them. To see list of augments, do `/fish augments`.
+Ingredients are what you cook with. MoFood has well over a hundred of them, from simple Salt to rare magical fruit. Each one unlocks at a certain mastery level: it's grayed out in menus until you reach that level, and you can't cook with it yet.
 
-## Crafting Augment
-Before crafting an augment, make sure you meet the level requirement to make the augment in `/fish augments`. While you're there, note the exact amount of item needed for the augmeent (we will explore why soon). If you meet the requirements here is the steps you need to do:
-- Find a couldron full of water
-- Drop the **EXACT** amount of ingredient, if it doesnt match it wont work
-- While holding a fishing rod, punch the cauldron
-- If you see particle and sound effects comming from the cauldron that meaens it works successfully
+<Gallery ids={['SALT', 'TOMATO', 'APPLE', 'BLUEBERRY', 'BASIL', 'RICE', 'CINNAMON', 'ALMOND', 'BROWN_MUSHROOM', 'HAM', 'SALMON', 'CHEESE', 'KETCHUP', 'HOPS', 'FADE_APPLE']} size={32} iconOnly />
 
-> TODO: add gif crafting augment
+## Where do ingredients come from?
 
-## Applying Augment
-To apply an augment to a fishing rod, first we need to open `/fish augment`. In there you will see two empty slot on the left, and two stained glass paane namede `Confirm Augment` and `Cancel Augment`. Here is the step you need to do to apply an augment to the rod
+| Source | Examples |
+|-|-|
+| 🌱 Crops in your [garden](/plugins/mofood/gardening) | <Item id="TOMATO" />, <Item id="LETTUCE" />, <Item id="STRAWBERRY" /> |
+| 🌳 [Bonsai trees](/plugins/mofood/forestry) | <Item id="APPLE" />, <Item id="CINNAMON" />, <Item id="ALMOND" /> |
+| 🍳 The [Condiments Kitchen](/plugins/mofood/cooking/condiments_kitchen) and [Jam Station](/plugins/mofood/cooking/jam_station) | <Item id="BUTTER" />, <Item id="KETCHUP" />, <Item id="APPLE_JAM" /> |
+| 🏪 [Shops in the town](/plugins/mofood/town) | <Item id="SALT" />, <Item id="YEAST" />, <Item id="KOJI_MOLD" /> |
+| 🎣 [Fishing](/plugins/mofood/fishing) | <Item id="COD" />, <Item id="SALMON" />, <Item id="SALMON_ROE" /> |
+| 🐄 Animals and vanilla items | <Item id="MILK_BUCKET" />, <Item id="EGG" />, <Item id="COOKED_BEEF" /> |
+| ✨ [Growth Chambers](/plugins/mofood/magical_farming/growth_chamber) | <Item id="FADE_APPLE" />, <Item id="ICE_PAWPAW" /> |
 
-- Open `/fish augment`
-- Place your fishing rod on the left empty slot where above it there is a book <McTexture item="item/book" width="16px" /> named `Fishing Rod`
-- Place the augment you want to apply(you can put stacked augment to put multiple level at once) on the right empty slot where above it there is a book <McTexture item="item/book" width="16px" /> named `Augment`
-- Click the lime stained glass pane <McTexture item="block/lime_stained_glass" width="16px" /> named `Confirm Augment`.
+## The Ingredient Pouch
 
-## Removing/Transfering Augment
-If  you want to transfer an augment to another rod or to sell, you have to remove it first. You cant remove a single augment from the rod, you can only remove all of it. The only penalty for removing augments is that it cost you 50k [entropy](/plugins/pyrofishing). To remove an augment, follow this steps:
+Your **Ingredient Pouch** is a bottomless bag for MoFood ingredients, and cooking pulls straight from it. Open it with `/food` → **Ingredient Pouch**. It's sorted into the same categories as this wiki (Fruits, Vegetables, Dairy Shelf and so on).
 
-- Make sure your inventory can hold all the augments once its removed
-- Open `/fish augment`
-- Place your fishing rod on the left empty slot where above it there is a book <McTexture item="item/book" width="16px" /> named `Fishing Rod`
-- In the bottom, click the tnt <McTexture item="block/tnt_side" width="16px" /> named `Remove Augment`
+| Action | How |
+|-|-|
+| Deposit one | Left-click the ingredient |
+| Deposit all of that ingredient | Shift + left-click |
+| Take one out | Right-click |
+| Take out a stack (64) | Shift + right-click |
+| Deposit everything at once | `/food ingredients deposit` |
+| Take out a specific amount | `/food ingredients withdraw <ingredient> <amount>` |
 
-:::warning
-There is no "**Are you sure?**" button when removing an augment.
+:::note
+**Star ingredients** (magical fruit) can't be stored in the pouch, because each star quality is its own item.
 :::
 
-<div style={{ display: 'flex', justifyContent: 'center' }}>
-  |Command|Description|
-  |-|-|
-  |`/fish augment`|Opens the augmenter menu|
-  |`/fish augments`|Opens the fishing augment list menu|en
-</div>
+## Categories
+
+Pick a category from the sidebar, or jump straight to one:
+
+- [Basic Ingredients](/plugins/mofood/ingredients/basic_ingredients)
+- [Vegetables](/plugins/mofood/ingredients/vegetables)
+- [Fruits](/plugins/mofood/ingredients/fruits)
+- [Berries](/plugins/mofood/ingredients/berries)
+- [Herbs](/plugins/mofood/ingredients/herb)
+- [Grains](/plugins/mofood/ingredients/grains)
+- [Spices](/plugins/mofood/ingredients/spices)
+- [Nuts](/plugins/mofood/ingredients/nuts)
+- [Mushrooms](/plugins/mofood/ingredients/mushroom)
+- [Meat](/plugins/mofood/ingredients/meat)
+- [Fish](/plugins/mofood/ingredients/fish)
+- [Dairy](/plugins/mofood/ingredients/dairy)
+- [Sauces](/plugins/mofood/ingredients/sauces)
+- [Brewing Ingredients](/plugins/mofood/ingredients/brewing_ingredients)
+- [Star Ingredients](/plugins/mofood/ingredients/special_ingredients)

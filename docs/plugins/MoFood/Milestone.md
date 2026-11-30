@@ -1,66 +1,87 @@
 ---
-title: Milestone
+title: Milestones
 slug: /plugins/mofood/milestone
+sidebar_position: 16
+description: Get paid for harvesting and cooking the same thing again and again.
 ---
 
-# Milestone
-Milestone is a feature that rewards the player after completing a certain number of tasked repetedly. There are three types of milestone you can get in mofood: Farming, Bonsai, and Cooking milestone. Each category have its own levels, and once you reached that level, you will get the corresponding money and noms.
+# Milestones
 
-:::note[Milestone Menu Navigation]
-`/food` -> `Player Profile` -> `Milestone`
+Milestones reward you for sticking with something. Every crop, every bonsai tree and every dish has its own milestone track. Harvest or cook enough of it and you reach the next milestone level, which pays out **Noms** and **money**.
+
+:::note[Where to find them]
+`/food` → **Player Profile** → **Milestones**
 :::
+
 <div style={{ maxWidth: 650, margin: '1rem auto' }}>
 
-![](../../assets/img/plugins/MoFood/milestone_menu.png)
-![](../../assets/img/plugins/MoFood/milestone_crop.png)
+![The milestone menu](../../assets/img/plugins/MoFood/milestone_menu.png)
+![Crop milestones](../../assets/img/plugins/MoFood/milestone_crop.png)
 
 </div>
 
-## Farming Milestone
-For each crop that you can plant in MoFood, there is a milestone for that crop. In this category, milestone are based on how many of that crop have you harvested.
+When you hit a milestone, a message in chat shows your new level, your totals for that crop and what you earned.
 
-|Level|Count|Money|Noms|
-|-|-|-|-|
-|I|100|-|-|
-|II|250|6000|2000|
-|III|750|9000|3000|
-|IV|2500|12000|4000|
-|V|3500|15000|5000|
-|VI|5000|18000|6000|
-|VII|10000|21000|7000|
-|VIII|12500|24000|8000|
-|IX|15000|27000|9000|
-|X|20000|30000|10000|
-|XI|25000|33000|11000|
-|XII|50000|36000|12000|
-|XiII|100000|39000|13000|
+## How much do I get?
+
+The payout grows with every level you reach on that milestone track: roughly the **level × the base payout** shown below, up to a cap of 500,000 Noms and $500,000.
+
+| Milestone type | Base Noms | Base money |
+|-|-|-|
+| 🌱 Crop | 1,000 | $1,000 |
+| 🌳 Tree | 1,000 | $1,000 |
+| 🍳 Cooking | 10 | $100 |
+
+Milestones also count towards [farming tool upgrades](/plugins/mofood/farming_tool/upgrades) and many [tool titles](/plugins/mofood/farming_tool/skins#titles), so they're worth chasing.
+
+## Crop Milestone
+
+One for every crop you can plant, based on how many of that crop you've harvested.
+
+| Level | Harvests needed |
+|-|-|
+| I | 100 |
+| II | 250 |
+| III | 750 |
+| IV | 2,500 |
+| V | 3,500 |
+| VI | 5,000 |
+| VII | 10,000 |
+| VIII | 12,500 |
+| IX | 15,000 |
+| X | 20,000 |
+| XI | 25,000 |
+| XII | 50,000 |
+| XIII | 100,000 |
 
 ## Tree Milestone
-For Tree Milestone, for each bonsai in MoFood, there will be a corresponding milestone tied into it. Milestone are based on how many of that bonsai you have harvested.
-|Level|Count|Money|Noms|
-|-|-|-|-|
-|I|10|500|500|
-|II|25|1000|1000|
-|III|50|1500|1500|
-|IV|100|2000|2000|
-|V|250|25000|25000|
+
+One for every bonsai tree, based on how many times you've harvested it.
+
+| Level | Harvests needed |
+|-|-|
+| I | 10 |
+| II | 25 |
+| III | 50 |
+| IV | 100 |
 
 ## Cooking Milestone
-Just like the previous two, for each cooking ingredient there is, there will be a corresponding milestone tied to it. This milestone category is based on how many of that recipe that you cooked.
+
+One for every dish, based on how many you've cooked. Cooking the [boosted recipe](/plugins/mofood/cooking#boosted-recipes) counts double.
+
+| Level | Dishes cooked |
+|-|-|
+| I | 10 |
+| II | 25 |
+| III | 50 |
+| IV | 100 |
+| V | 250 |
+| VI | 500 |
+| VII | 1,000 |
+| VIII | 2,500 |
+| IX | 5,000 |
+| X | 10,000 |
 
 :::info
-Limited time food (ones that are only active on events) does not have a ,milestone, only regular foods do.
+Event-only dishes don't have milestones.
 :::
-
-|Level|Count|Money|Noms|
-|-|-|-|-|
-|I|10|-|-|
-|II|25|200|20|
-|III|50|300|30|
-|IV|100|400|40|
-|V|250|500|50|
-|VI|500|600|60|
-|VII|1000|700|70|
-|VIII|2500|800|80|
-|IX|5000|900|90|
-|X|10000|1000|100|

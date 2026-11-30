@@ -1,5 +1,6 @@
 {
   "label": "Brewing",
+  "position": 10,
   "link": {
     "type": "doc",
     "id": "plugins/MoFood/Brewing/index"

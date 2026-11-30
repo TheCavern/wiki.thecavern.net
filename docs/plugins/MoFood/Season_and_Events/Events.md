@@ -1,86 +1,134 @@
+---
+title: Events
+slug: /plugins/mofood/events
+sidebar_position: 3
+description: Seasonal MoFood events and yearly real-world events.
+---
+
+import Item from '@site/src/components/MoFood/Item';
+
 # Events
 
-To spice up the MoFood gameplay, there are serveral events that can happen. There are two types of events in MoFood, seasonal events and annual event. 
+Events shake up the usual MoFood routine with bonuses, special crops and prizes. There are two kinds:
 
-## Seasonal Event List
+- **Seasonal events** follow the [MoFood calendar](/plugins/mofood/seasons), so they come around every in-game year (every few real days).
+- **Yearly events** follow real-world dates, like Easter and Halloween. They happen once a real year, and usually have goals, leaderboards and big prizes.
 
-As the name suggest, seasonal event happens every MoFood seasons. In this type of event, it provides you with some boost or effects that will aid you doing MoFood during the event. Since the event hinges on the seasonal cycle in mofood, this event happens frequently every few irl days.
+Check what's on right now with `/food events`.
 
-### Autumn Harvest (12 September -> 2 October)
+## Seasonal events
 
-![](../../../assets/img/plugins/MoFood/event_autumn_harvest.png)
+### 🍂 Autumn Harvest Festival \{#autumn-harvest\}
 
-|Effects|
-|-|
-|Double Crop Yield|
-|Bonus Seeds|
-|+50% Mastery XP|
+**When:** 15 September → 5 October (MoFood calendar)
 
-### Merchant'S Fortune (16 November -> 21 November)
+![Autumn Harvest](../../../assets/img/plugins/MoFood/event_autumn_harvest.png)
 
-![](../../../assets/img/plugins/MoFood/event_merchants_fortune.png)
+The best time of the year to farm.
 
-|Effects|
-|-|
-|Bonus Noms from harvests|
-|Bonus money rewards|
-|+50% Mastery XP|
+- **2× crop yield** on every harvest
+- **15% chance** of bonus seeds
+- **+50% mastery XP**
 
-### Spring Fesival (10 February -> 14 February)???
+### ⚜ Merchant's Fortune \{#merchants-fortune\}
 
-![](../../../assets/img/plugins/MoFood/event_spring_festival.png)
+**When:** 20 November → 25 November (MoFood calendar)
 
-|Effects|
-|-|
-|Boosted Drops|
+![Merchant's Fortune](../../../assets/img/plugins/MoFood/event_merchants_fortune.png)
 
-## Annual Event List
+Farming pays out in cash.
 
-Annual Event differs from your regular seasonal events. Annual event happens once per IRL year. This kind of events is tied to real life events. Unlike seasonal event, annual events have a certain goal that you need to achieve to obtain a reward, you also can compete with other players to reach the leaderboard and server will rewards the top players on that event leaderboard at the end of the event.
+- Earn **money** while harvesting crops
+- **1% chance** per harvest of a bonus 250–5,000 Noms
 
-### Easter Carrot (4 April -> 9 April)
+### ✿ Spring Festival \{#spring-festival\}
 
-![](../../../assets/img/plugins/MoFood/event_easter_carrot.png)
+**When:** 10 February → 14 February (MoFood calendar)
 
-:::warning[TO-DO]
-explain easter carrit
-:::
+![Spring Festival](../../../assets/img/plugins/MoFood/event_spring_festival.png)
 
-![](../../../assets/img/plugins/MoFood/event_easter_carrot_menu.png)
+A cheerful little festival with its own crop and shop.
 
-![](../../../assets/img/plugins/MoFood/event_easter_carrot_info.png)
+- Earn **Spring Tokens** while you farm
+- Grow the **Spring Festival Blossom**, an event-only star ingredient grown in a [Growth Chamber](/plugins/mofood/magical_farming/growth_chamber)
+- Spend Spring Tokens at the **Spring Festival Shop**:
 
+| Item | Price | Limit |
+|-|-|-|
+| Spring Festival Blossom Seed | 25 Spring Tokens | — |
+| <Item id="SMALL_NOM_POUCH" /> | 15 Spring Tokens | 5 |
+| <Item id="LARGE_NOM_POUCH" /> | 45 Spring Tokens | 2 |
+
+## Yearly events
+
+### 🥕 Easter Event \{#easter-event\}
+
+**When:** From 5 April, for 5 days (real-world dates)
+
+![Easter Carrot](../../../assets/img/plugins/MoFood/event_easter_carrot.png)
+
+Easter is a **Gardening competition**. During the event you can buy and plant **Easter Carrot** seeds (10 Noms each), which grow in any season. Every Easter Carrot you harvest counts towards your score.
+
+![Easter event menu](../../../assets/img/plugins/MoFood/event_easter_carrot_menu.png)
+
+![Easter event info](../../../assets/img/plugins/MoFood/event_easter_carrot_info.png)
 
 #### Tracking your progress
 
-:::warning[TO-DO]
-explain milestone, list the milestone
+Open the event from `/food events` to see your harvest count, your rank on the leaderboard and when the event ends.
+
+![Easter schedule](../../../assets/img/plugins/MoFood/event_easter_carrot_schedule.png)
+
+#### Community goal
+
+The whole server works towards a shared goal of **250,000 Easter Carrots**. The progress bar in the event menu shows how close everyone is.
+
+![Easter community goal](../../../assets/img/plugins/MoFood/event_easter_carrot_community_goal.png)
+
+#### Milestones
+
+You also earn personal rewards as you go:
+
+| Easter Carrots harvested | Reward |
+|-|-|
+| 100 | 1 Small Nom Pouch |
+| 500 | 2 Small Nom Pouches + $10,000 |
+| 1,000 | 1 Large Nom Pouch + $25,000 |
+| 2,500 | 2 Large Nom Pouches + $50,000 |
+| 5,000 | 3 Large Nom Pouches + 50 Coins |
+| 10,000 | 5 Large Nom Pouches + 100 Coins |
+
+![Easter milestones](../../../assets/img/plugins/MoFood/event_easter_carrot_milestone.png)
+
+#### Rewards
+
+When the event ends, the **top 5** players on the leaderboard win prizes. First place gets $2,500,000, 5,000,000 Noms, 1,500 Coins, a special tag and the *Carrot Champion* title. Second and third get smaller versions of the same bundle.
+
+Claim your rewards from the claim inbox in the event log.
+
+![Easter reward claims](../../../assets/img/plugins/MoFood/event_easter_carrot_reward_claims.png)
+
+### 🎃 Halloween \{#halloween\}
+
+**When:** From 17 October, for 14 days (real-world dates)
+
+During Halloween, farming earns you **Trick or Treat Bags**: you get one for every **1,000 crops** you harvest (crops harvested by enchantments count for a quarter). Right-click a bag to open it. Every bag gives:
+
+- 5 **Candy Corn** (the event currency)
+- Some Gardening XP (250–2,500)
+- A Candied Pumpkin Seed
+
+…plus a random bonus, from bonsai (up to **Divine**!) and reroll tokens to Nom Pouches and pet treats.
+
+Spend Candy Corn in the **Halloween shop** (`/food halloween`) on:
+
+- The **Pumpkin Pal** pet, which you feed once a day for rewards
+- The **Pumpkin King** [tool title](/plugins/mofood/farming_tool/skins#titles)
+- The **Spooky Pumpkin Pie** recipe
+- Limited 3★ [star fruit](/plugins/mofood/magical_farming/magical_fruits)
+- Treats for your pet
+- Noms
+
+:::info
+When Halloween ends, any unopened Trick or Treat Bags can still be opened, and your Candy Corn is saved for next year.
 :::
-
-
-![](../../../assets/img/plugins/MoFood/event_easter_carrot_schedule.png)
-
-
-#### Community Goal
-
-:::warning[TO-DO]
-explain community goal, whats the goal, how it works, and what you get once reached
-:::
-
-![](../../../assets/img/plugins/MoFood/event_easter_carrot_community_goal.png)
-
-#### Milestone
-
-:::warning[TO-DO]
-explain milestone, list the milestone
-:::
-
-![](../../../assets/img/plugins/MoFood/event_easter_carrot_milestone.png)
-
-#### Reward 
-
-:::warning[TO-DO]
-explain milestone, list the milestone
-:::
-
-![](../../../assets/img/plugins/MoFood/event_easter_carrot_reward_claims.png)

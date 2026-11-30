@@ -1,0 +1,27 @@
+.item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.icon {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  flex-shrink: 0;
+}
+
+.swatch {
+  display: inline-block;
+  flex-shrink: 0;
+  border-radius: 50% 50% 40% 40%;
+  border: 2px solid rgba(0, 0, 0, 0.35);
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 1rem 0 1.5rem;
+}

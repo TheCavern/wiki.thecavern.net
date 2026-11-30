@@ -1,28 +1,57 @@
 ---
 title: Seasons
 slug: /plugins/mofood/seasons
+sidebar_position: 1
+description: How MoFood's seasons work and how they affect your crops.
 ---
 
-# Seasons
-You may notice that some of your crops do not grow during certain periods and then suddenly thrive at other times, this is because crops in MoFood are tied to specific seasons. The plugin introduces four seasons that directly affect crop growth behavior, which is spring, summer, autumn, and winter. Some crops are restricted to a single season, while others can grow across multiple seasons, and a few are capable of growing all year-round regardless of the season.
+import CropsBySeason from '../_generated/crops_by_season.mdx';
 
-|Name|Length (MC Days)|
-|-|-|
-|Spring|91|
-|Summer|94|
-|Autumn|91|
-|Winter|89|
+# Seasons
+
+Ever noticed a crop that just won't grow, and then a day later it's thriving? That's the seasons. MoFood has its own calendar with **spring, summer, autumn and winter**, and every crop only grows in certain seasons. Some grow in just one, some in several, and a few grow all year round.
+
+## How long is a season?
+
+The MoFood calendar runs on Minecraft days (20 real minutes each), and a full MoFood year is 365 Minecraft days.
+
+| Season | Length (Minecraft days) | Roughly in real time |
+|-|-|-|
+| 🌸 Spring | 91 | ~30 hours |
+| ☀️ Summer | 94 | ~31 hours |
+| 🍂 Autumn | 91 | ~30 hours |
+| ❄️ Winter | 89 | ~30 hours |
+
+So a whole MoFood year goes by in about **5 real days**, and each season comes back around about once every 5 days.
 
 <div style={{ maxWidth: 500, margin: '1rem auto' }}>
 
-![](../../../assets/img/plugins/MoFood/season_crops.png)
+![Seasonal crops](../../../assets/img/plugins/MoFood/season_crops.png)
 
 </div>
 
-When entering a new season, there will be a broadcast message in chat that tells you what's the new season is. If you want to check the current season you are in, you can either locate them in `tab` menu, or open the `/food` menu.
+## Checking the season
+
+When a new season starts, everyone gets a message in chat. You can also check the current season at any time:
+
+- in the **Tab** list
+- in the `/food` menu
+- in the [Season Tracker](/plugins/mofood/season_tracker), which shows the full calendar
 
 <div style={{ maxWidth: 650, margin: '1rem auto' }}>
 
-![](../../../assets/img/plugins/MoFood/season_chat_message.png)
+![New season message](../../../assets/img/plugins/MoFood/season_chat_message.png)
 
 </div>
+
+## What grows when?
+
+<CropsBySeason />
+
+:::tip
+[Seed Seller Sally](/plugins/mofood/town#seed-shop) only sells seeds for the current season, so if you want to get a head start on next season, buy seeds while you can and keep them for later. A **Growth Regulator** can also keep crops growing out of season (see [Gardening](/plugins/mofood/gardening#growth-regulators)).
+:::
+
+## Seasonal events
+
+Some [events](/plugins/mofood/events) are tied to dates in the MoFood calendar, so they happen once every MoFood year (every few real days).
